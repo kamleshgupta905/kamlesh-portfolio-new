@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kamlesh-portfolio-three.vercel.app/sitemap.xml
+Sitemap: https://kamlesh-portfolio-new.vercel.app/sitemap.xml
